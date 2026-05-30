@@ -319,7 +319,7 @@ IF OLD.salary IS DISTINCT FROM NEW.salary THEN
 
 > *"OLD y NEW te dan cómo estaba el registro antes y cómo queda después de la modificación."*
 
-> *"Esto es sumamente útil para determinar o grabar logs o ver cómo estaba la data para compararla antes y después."**
+> *"Esto es sumamente útil para determinar o grabar logs o ver cómo estaba la data para compararla antes y después."*
 
 ---
 

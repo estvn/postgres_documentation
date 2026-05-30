@@ -305,7 +305,7 @@ SELECT * FROM mi_secuencia;
 
 > *"UUID es una forma de generar identificadores únicos universales con extensión, no es tan fácil como hacer clic derecho y drop, porque viene de una extensión."*
 
-> *"En la vida real, ustedes van a usar algún programa que les permite generar el diagrama entidad-relación, el cual exporta scripts de creación para que no tengan que reinventar la rueda una y otra vez."**
+> *"En la vida real, ustedes van a usar algún programa que les permite generar el diagrama entidad-relación, el cual exporta scripts de creación para que no tengan que reinventar la rueda una y otra vez."*
 
 ---
 

@@ -147,7 +147,7 @@
 
 > *"Cada quien diseña la base de datos como mejor se adapte. Ustedes son quienes van a darle mantenimiento."*
 
-> *"Puede que todo esté bueno y solo ocupemos expandirlo, añadir constraints, pulirlo u optimizar queries."**
+> *"Puede que todo esté bueno y solo ocupemos expandirlo, añadir constraints, pulirlo u optimizar queries."*
 
 ---
 

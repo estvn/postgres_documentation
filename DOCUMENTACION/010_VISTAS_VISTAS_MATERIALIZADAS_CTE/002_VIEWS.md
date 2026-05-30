@@ -329,7 +329,7 @@ GROUP BY week;
 
 > *"La vista no almacena datos. Cuando llaman la vista, ejecutan el query subyacente."*
 
-> *"Si hacen agregaciones sobre una vista, es un doble procesamiento. A veces es mejor ir directamente a las tablas."**
+> *"Si hacen agregaciones sobre una vista, es un doble procesamiento. A veces es mejor ir directamente a las tablas."*
 
 ---
 

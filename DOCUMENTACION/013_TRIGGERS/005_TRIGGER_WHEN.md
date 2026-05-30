@@ -237,7 +237,7 @@ WHERE event_object_table = 'user';
 
 > *"Ya no tenemos el registro 6 porque la condición del trigger no se cumplió."*
 
-> *"Ustedes ya son libres de hacer, deshacer, jugar, probar y hacer todo lo que deseen con sus triggers."**
+> *"Ustedes ya son libres de hacer, deshacer, jugar, probar y hacer todo lo que deseen con sus triggers."*
 
 ---
 

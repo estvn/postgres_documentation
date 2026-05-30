@@ -190,7 +190,7 @@
 |---------------|--------------------------------|
 | Encriptación | `pgcrypto` (`encrypt()`, `decrypt()`) |
 | UUID | `gen_random_uuid()` |
-| Búsqueda全文 | `tsvector`, `tsquery` |
+| Búsqueda de texto completo | `tsvector`, `tsquery` |
 | JSON | Tipo `JSONB` + operadores |
 
 ### 14. Aplicar constraints (checks, llaves, índices)

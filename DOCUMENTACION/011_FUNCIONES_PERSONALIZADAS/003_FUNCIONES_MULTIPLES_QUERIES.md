@@ -273,7 +273,7 @@ Veremos `ROWTYPE` en detalle en la próxima clase.
 
 > *"Voy a almacenar en employee_job_id y current_salary, en el mismo orden de las columnas que estoy seleccionando."*
 
-> *"No puede ser posible que a una persona le vayan a pagar con números negativos. Ahí ya nos cae el sindicato encima."**
+> *"No puede ser posible que a una persona le vayan a pagar con números negativos. Ahí ya nos cae el sindicato encima."*
 
 ---
 

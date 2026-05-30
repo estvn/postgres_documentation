@@ -211,7 +211,7 @@ CREATE TABLE users (
 
 > *"Es particularmente útil en sistemas de likes o en la parte de Airbnb que vamos a hacer más adelante."*
 
-> *"Podemos saber qué persona le dio like a qué cosa. Si la persona le quita el like, usamos la llave compuesta para eliminarlo."**
+> *"Podemos saber qué persona le dio like a qué cosa. Si la persona le quita el like, usamos la llave compuesta para eliminarlo."*
 
 ---
 

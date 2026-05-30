@@ -282,7 +282,7 @@ LIMIT 5;
 
 > *"Estos son usos súper comunes: crean su función y le mandan basado en el query que se está creando, van a llamar su función."*
 
-> *"Como pueden observar, no es para nada complicado. Una vez sabemos las estructuras para crearlo, es muy similar siempre."**
+> *"Como pueden observar, no es para nada complicado. Una vez sabemos las estructuras para crearlo, es muy similar siempre."*
 
 ---
 

@@ -323,7 +323,7 @@ $$ LANGUAGE plpgsql;
 
 > *"Cuando un procedimiento almacenado tiene modificaciones como UPDATE, ustedes van a querer poner un COMMIT para impactar la base de datos."*
 
-> *"Intentén resolver este problema. Inténtenlo hacer ustedes."**
+> *"Intentén resolver este problema. Inténtenlo hacer ustedes."*
 
 ---
 

@@ -298,7 +298,7 @@ FROM employees;
 
 > *"El aumento está basado en lo máximo que se le puede dar al empleado, no directamente sobre su salario actual."*
 
-> *"Cuando ustedes sepan hacer queries, les va a facilitar muchísimo su existencia."**
+> *"Cuando ustedes sepan hacer queries, les va a facilitar muchísimo su existencia."*
 
 ---
 

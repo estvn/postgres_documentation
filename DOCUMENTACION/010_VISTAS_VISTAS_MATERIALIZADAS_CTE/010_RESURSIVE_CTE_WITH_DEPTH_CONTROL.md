@@ -326,7 +326,7 @@ ORDER BY path;
 
 > *"Cuando ustedes colocan el WHERE en el query recursivo, no va a seguir trayendo ni procesando más data, tan pronto esta condición se cumpla."*
 
-> *"Si esto está demorando mucho, pueden cancelar y matar el proceso."**
+> *"Si esto está demorando mucho, pueden cancelar y matar el proceso."*
 
 ---
 

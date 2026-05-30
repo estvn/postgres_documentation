@@ -304,7 +304,7 @@ JOIN continent B ON A.Continent = B.code
 
 > *"Lo que más van a hacer es INNER JOIN, LEFT OUTER JOIN, o LEFT OUTER JOIN con exclusión."*
 
-> *"Prefiero poner INNER JOIN para ser más estándar con otros motores de base de datos."**
+> *"Prefiero poner INNER JOIN para ser más estándar con otros motores de base de datos."*
 
 ---
 

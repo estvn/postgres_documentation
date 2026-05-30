@@ -265,7 +265,7 @@ WHERE l.user_id IS NULL OR n.user_id IS NULL;
 
 > *"Si ponen ORDER BY descendente, primero van los nulos y luego las Z. Bien interesante."*
 
-> *"Hay un montón de formas de hacer queries para saber qué registros no existen en una tabla o en la otra. Esto es bastante útil."**
+> *"Hay un montón de formas de hacer queries para saber qué registros no existen en una tabla o en la otra. Esto es bastante útil."*
 
 ---
 

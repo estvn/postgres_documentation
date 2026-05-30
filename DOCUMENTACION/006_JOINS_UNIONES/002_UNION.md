@@ -209,7 +209,7 @@ ORDER BY name ASC;
 | 5 | North America |
 | 7 | South America |
 
-> *"Primero se unen los resultados, luego se aplica el ORDER BY."**
+> *"Primero se unen los resultados, luego se aplica el ORDER BY."*
 
 ---
 
@@ -282,7 +282,7 @@ ORDER BY name;
 
 > *"La ventaja de las uniones es que también usan los índices. Principalmente yo he usado UNION para generar reportes."*
 
-> *"TODO esto lo pudimos haber hecho con un solo IN, pero obviamente quiero explicar la parte de las uniones."**
+> *"TODO esto lo pudimos haber hecho con un solo IN, pero obviamente quiero explicar la parte de las uniones."*
 
 ---
 

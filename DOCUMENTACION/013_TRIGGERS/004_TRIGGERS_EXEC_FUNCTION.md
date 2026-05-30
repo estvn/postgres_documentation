@@ -298,7 +298,7 @@ DROP FUNCTION create_session_log();
 
 > *"El problema es que tiene mucho sentido. Estoy diciendo que cada vez que se actualiza el usuario quiero crear una sesión, lo cual no es correcto."*
 
-> *"Solo debería suceder cuando cambia el valor de last_login en nuestra tabla de usuario."**
+> *"Solo debería suceder cuando cambia el valor de last_login en nuestra tabla de usuario."*
 
 ---
 

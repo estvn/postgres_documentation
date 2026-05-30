@@ -238,7 +238,7 @@ WHERE cl.isofficial = true;
 
 > *"Cuando trabajen con queries complejos, vayan paso por paso. No traten de atacar todo el problema de una sola vez."*
 
-> *"Hay muchos caminos para llegar a la misma solución. Si lo hicieron de otra forma, eso también está bien."**
+> *"Hay muchos caminos para llegar a la misma solución. Si lo hicieron de otra forma, eso también está bien."*
 
 ---
 

@@ -220,7 +220,7 @@ WHERE hire_date >= DATE_TRUNC('year', CURRENT_DATE) - INTERVAL '1 year'
 
 > *"No queremos tener código duro. No queremos tener que cambiar el query cada año."*
 
-> *"Les voy a enseñar un par de cosillas con intervalos en la próxima clase."**
+> *"Les voy a enseñar un par de cosillas con intervalos en la próxima clase."*
 
 ---
 

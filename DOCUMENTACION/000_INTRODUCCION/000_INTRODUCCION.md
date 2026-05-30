@@ -1,5 +1,6 @@
+# Introducción al Curso de SQL
 
-- https://gist.github.com/Klerith/591fff6e2a393f19beb698ed44f0aa5e
+> Recurso: [Hoja de atajos y recursos del curso](https://gist.github.com/Klerith/591fff6e2a393f19beb698ed44f0aa5e)
 
 **Objetivos:**
 

@@ -277,7 +277,7 @@ MAKE_INTERVAL(years => EXTRACT(YEAR FROM CURRENT_DATE)::INTEGER)
 
 > *"Si meten la pata y sale mal, van a tener que hacer respaldos o volcar información. Es difícil recuperarse."*
 
-> *"Estas cosas tienen que salir bien a la primera. Siempre verifiquen con SELECT antes de UPDATE."**
+> *"Estas cosas tienen que salir bien a la primera. Siempre verifiquen con SELECT antes de UPDATE."*
 
 ---
 

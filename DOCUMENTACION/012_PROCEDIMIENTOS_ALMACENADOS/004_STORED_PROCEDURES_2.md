@@ -298,7 +298,7 @@ CREATE TABLE raise_history (
 
 > *"Después ustedes en su aplicación simplemente van a llamar al procedimiento almacenado y ya. Es fácil de actualizar y usar."*
 
-> *"Queremos hacer dos cosas a la vez con el procedimiento almacenado: actualizar empleados y crear histórico."**
+> *"Queremos hacer dos cosas a la vez con el procedimiento almacenado: actualizar empleados y crear histórico."*
 
 ---
 

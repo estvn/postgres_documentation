@@ -170,7 +170,7 @@ Medium es una plataforma de publicación de artículos. Las funcionalidades prin
 
 > *"Ustedes van a saber qué queries son posibles de hacer, qué cosas pueden solicitar, qué cosas no son posibles de extraer."*
 
-> *"Espero que se diviertan, se relajen y ya van a ver qué divertido es empezar a trabajar y mostrar nuestro diseño de base de datos."**
+> *"Espero que se diviertan, se relajen y ya van a ver qué divertido es empezar a trabajar y mostrar nuestro diseño de base de datos."*
 
 ---
 

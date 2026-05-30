@@ -284,7 +284,7 @@ SELECT crypt('123456', gen_salt('bf', 12));
 
 > *"Si la contraseña es correcta, me va a regresar el registro. Básicamente ya tenemos nuestro sistema de encriptación de contraseñas."*
 
-> *"Recuerden nunca grabar esas contraseñas de manera explícita para que nadie las pueda ver."**
+> *"Recuerden nunca grabar esas contraseñas de manera explícita para que nadie las pueda ver."*
 
 ---
 

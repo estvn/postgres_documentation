@@ -296,7 +296,7 @@ Después de crear el procedimiento, presiona `Ctrl+R` / `Cmd+R` para refrescar.
 
 > *"A mis desarrolladores les doy el procedimiento almacenado, no les doy acceso directo a la inserción de mis tablas."*
 
-> *"Es bien conveniente porque hacemos transacciones que nos ayudan a revertir en caso de algún problema."**
+> *"Es bien conveniente porque hacemos transacciones que nos ayudan a revertir en caso de algún problema."*
 
 ---
 

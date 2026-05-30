@@ -200,7 +200,7 @@ DROP EXTENSION IF EXISTS "uuid-ossp";
 
 > *"Si intento ingresar algo que no es un UUID, me va a dar un error. Esto también me gusta mucho de PostgreSQL."*
 
-> *"Estas funciones son bastante ligeras y no estorban mucho en la base de datos."**
+> *"Estas funciones son bastante ligeras y no estorban mucho en la base de datos."*
 
 ---
 

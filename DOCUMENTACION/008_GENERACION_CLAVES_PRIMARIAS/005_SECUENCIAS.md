@@ -271,7 +271,7 @@ CREATE SEQUENCE ciclo_seq
 
 > *"Si quieren hacer llaves compuestas (año + secuencia), CYCLE es muy útil."*
 
-> *"La secuencia es un objeto independiente. Puede ser usada por múltiples tablas."**
+> *"La secuencia es un objeto independiente. Puede ser usada por múltiples tablas."*
 
 ---
 

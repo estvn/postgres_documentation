@@ -217,7 +217,7 @@ La tabla `countrylanguage` tiene una columna `Language` que contiene texto repet
 
 ### ¿Cuál es el problema?
 
-> *"Esta columna está altamente duplicada. Si por alguna razón nos damos cuenta de que 'Spanish' estaba mal escrito, tendríamos que corregirlo en todo el lugar, en lugar de cambiar solo una vez."**
+> *"Esta columna está altamente duplicada. Si por alguna razón nos damos cuenta de que 'Spanish' estaba mal escrito, tendríamos que corregirlo en todo el lugar, en lugar de cambiar solo una vez."*
 
 ### La solución: Tabla `language` normalizada
 
@@ -232,7 +232,7 @@ Ya creamos la tabla `language`:
 
 ### Tarea para la próxima clase
 
-> *"Basado en este query, deben evitar usar `A.Language` y deben hacerlo con la relación a la tabla de idiomas que tenemos (`language`)."**
+> *"Basado en este query, deben evitar usar `A.Language` y deben hacerlo con la relación a la tabla de idiomas que tenemos (`language`)."*
 
 ```sql
 -- En lugar de usar A.Language (texto)
@@ -287,7 +287,7 @@ SELECT * FROM (SELECT ...) AS alias;
 
 > *"Esto es muy similar a una vista. La vista queda literalmente como un objeto en la base de datos."*
 
-> *"La tarea: eviten usar A.Language y háganlo con la relación a la tabla de idiomas (language)."**
+> *"La tarea: eviten usar A.Language y háganlo con la relación a la tabla de idiomas (language)."*
 
 ---
 

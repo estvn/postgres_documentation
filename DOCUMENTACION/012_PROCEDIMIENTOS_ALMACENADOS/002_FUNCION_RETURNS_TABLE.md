@@ -224,7 +224,7 @@ SELECT * FROM generate_numbers(5);
 
 > *"Los campos que van a regresar tienen que definir los tipos de datos aquí. Si es posible, definan la precisión."*
 
-> *"Esto es un simple calentamiento para que entremos en calor en las funciones."**
+> *"Esto es un simple calentamiento para que entremos en calor en las funciones."*
 
 ---
 

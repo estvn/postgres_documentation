@@ -295,7 +295,7 @@ Parte Recursiva ←────┐
 
 > *"Hay dos formas de hacer el valor inicial: `VALUES (5)` o `SELECT 5`. Cualquiera funciona."*
 
-> *"Este es nuestro primer query recursivo. Sé que tal vez muchos van a decir 'esto no me sirve absolutamente nada', pero ya van a verlo en la práctica."**
+> *"Este es nuestro primer query recursivo. Sé que tal vez muchos van a decir 'esto no me sirve absolutamente nada', pero ya van a verlo en la práctica."*
 
 ---
 
