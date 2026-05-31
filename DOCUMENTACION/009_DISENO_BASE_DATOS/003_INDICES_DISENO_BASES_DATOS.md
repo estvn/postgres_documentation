@@ -238,7 +238,7 @@ CREATE INDEX idx_lists_user_id ON lists (user_id);
 
 > *"El slug tiene que ser único también, porque lo vamos a utilizar para llegar rápidamente mediante una URL a un post."*
 
-> *"Los claps: un usuario no puede dar clap dos veces al mismo post, entonces post_id + user_id debe ser un índice compuesto único."**
+> *"Los claps: un usuario no puede dar clap dos veces al mismo post, entonces post_id + user_id debe ser un índice compuesto único."*
 
 ---
 

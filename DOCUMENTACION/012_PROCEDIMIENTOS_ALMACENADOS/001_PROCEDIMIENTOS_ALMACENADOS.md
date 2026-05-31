@@ -221,7 +221,7 @@ CALL aplicar_aumento(101, 10);
 
 > *"La base de datos ya tiene toda la data. Es más rápido que tener que traer información de un registro, otro registro."*
 
-> *"Si algo sale mal, no fue su culpa, fue culpa de quien escribió el procedimiento."**
+> *"Si algo sale mal, no fue su culpa, fue culpa de quien escribió el procedimiento."*
 
 ---
 

@@ -216,7 +216,7 @@ En la próxima clase implementaremos el **CTE recursivo** que resuelve este prob
 
 > *"Un primer nivel o segundo nivel tal vez no es muy complicado. Un tercer, cuarto, quinto nivel ya se vuelve verdaderamente un infierno."*
 
-> *"Esto se puede resolver con un query recursivo, que va a ser mucho más fácil."**
+> *"Esto se puede resolver con un query recursivo, que va a ser mucho más fácil."*
 
 ---
 

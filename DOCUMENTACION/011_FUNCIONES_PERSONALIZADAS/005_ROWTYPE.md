@@ -277,7 +277,7 @@ $$ LANGUAGE plpgsql;
 
 > *"Ustedes pueden acceder a la columna job_id mediante emp_record.job_id, porque eso es lo que tiene la línea del empleado."*
 
-> *"Ahora tenemos un mensaje bonito con el nombre del empleado."**
+> *"Ahora tenemos un mensaje bonito con el nombre del empleado."*
 
 ---
 

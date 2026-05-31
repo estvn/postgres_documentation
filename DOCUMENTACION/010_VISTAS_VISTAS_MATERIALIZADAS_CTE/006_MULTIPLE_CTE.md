@@ -315,7 +315,7 @@ SELECT * FROM nombre_cte3;
 
 > *"Ustedes pueden probar, jugar con esta información. Este es un uso técnico para simplificar queries."*
 
-> *"Esto es importante comprenderlo cuando lleguemos a la parte de queries recursivos, que literalmente se pueden resolver más fácilmente con queries recursivos."**
+> *"Esto es importante comprenderlo cuando lleguemos a la parte de queries recursivos, que literalmente se pueden resolver más fácilmente con queries recursivos."*
 
 ---
 

@@ -293,7 +293,7 @@ REFRESH MATERIALIZED VIEW CONCURRENTLY weekly_post_stats;
 
 > *"Claramente la vista materializada es más rápida. Cuando tienes miles de millones de registros, es sumamente eficiente."*
 
-> *"Si ustedes tienen cuota de espacio o pagan por almacenamiento, tengan presente que la vista materializada consume espacio."**
+> *"Si ustedes tienen cuota de espacio o pagan por almacenamiento, tengan presente que la vista materializada consume espacio."*
 
 ---
 

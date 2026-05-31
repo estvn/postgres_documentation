@@ -278,7 +278,7 @@ SELECT
 
 > *"En el material adjunto tienen la documentación oficial con todas las funciones de extracción. Ahí pueden ver horas, meses, décadas, 'dow', 'doy', 'quarter'."*
 
-> *"Ojen primero la documentación oficial, sepan cómo funciona, luego pueden proceder a otras documentaciones."**
+> *"Ojeen primero la documentación oficial, sepan cómo funciona, luego pueden proceder a otras documentaciones."*
 
 ---
 

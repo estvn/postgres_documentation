@@ -252,7 +252,7 @@ FROM employees;
 
 > *"No podemos concatenar para formar el intervalo. La sintaxis tiene que estar definida."*
 
-> *"MAKE_INTERVAL nos permite crear intervalos de forma dinámica, con valores de columnas o cálculos."**
+> *"MAKE_INTERVAL nos permite crear intervalos de forma dinámica, con valores de columnas o cálculos."*
 
 ---
 

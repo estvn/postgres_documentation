@@ -190,7 +190,7 @@ INSERT INTO users4 (username) VALUES ('Carlos');    -- user_id = 104
 
 > *"Con `ALWAYS`, el ID tiene que ser por defecto. Si lo mandas manualmente, la base de datos lo rechaza."*
 
-> *"A la larga, ambos son comunes, pero IDENTITY ofrece restricciones que SERIAL no tiene."**
+> *"A la larga, ambos son comunes, pero IDENTITY ofrece restricciones que SERIAL no tiene."*
 
 ---
 

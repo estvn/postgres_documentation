@@ -309,7 +309,7 @@ WHERE LOWER(name) = 'melisa'
 | **Operador LIKE** | Búsquedas parciales con comodines |
 | **Comodín %** | Cero o más caracteres |
 | **Comodín _** | Exactamente un carácter |
-| **ILINE (PostgreSQL)** | LIKE insensible a mayúsculas |
+| **ILIKE (PostgreSQL)** | LIKE insensible a mayúsculas |
 | **Advertencia** | `LIKE '%texto%'` puede ser lento en tablas grandes |
 | **Próxima sesión** | DELETE y ejercicios integradores |
 

@@ -351,7 +351,7 @@ SELECT * FROM hierarchy;
 
 > *"El principal objetivo por el cual he usado CTE es para consultas recursivas, cuando tienen estructuras jerárquicas."*
 
-> *"Si no definen bien la condición de parada, pueden caer en recursividad infinita."**
+> *"Si no definen bien la condición de parada, pueden caer en recursividad infinita."*
 
 ---
 

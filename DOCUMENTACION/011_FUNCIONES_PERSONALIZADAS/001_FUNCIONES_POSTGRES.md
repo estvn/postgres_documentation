@@ -193,7 +193,7 @@ SELECT saludar('Fernando');
 
 > *"Los procedimientos almacenados tienen por objetivo ejecutar un proceso, no devolver un valor para usar en SELECT."*
 
-> *"La ventaja es que el cálculo se hace directamente en la base de datos, donde ya tenemos la data a mano."**
+> *"La ventaja es que el cálculo se hace directamente en la base de datos, donde ya tenemos la data a mano."*
 
 ---
 

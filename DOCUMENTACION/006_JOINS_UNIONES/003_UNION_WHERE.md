@@ -40,7 +40,7 @@ SELECT * FROM country A, continent B;
 | Afghanistan | Europe |
 | ... | (por cada continente) |
 
-> *"Ocho registros de Afganistán, ocho de Albania. Esto no es el resultado que queremos. Esta información no me sirve para nada."**
+> *"Ocho registros de Afganistán, ocho de Albania. Esto no es el resultado que queremos. Esta información no me sirve para nada."*
 
 ---
 
@@ -147,7 +147,7 @@ FROM continent B
 | 4+ tablas | Nombres explícitos | `country ctry, continent cont, city ct` |
 | Consultas complejas | Abreviaturas significativas | `ord o, cust c, prod p` |
 
-> *"Yo prefiero trabajar con A, B y C cuando son solo hasta 3 tablas. Cuando hay más de 3 tablas en una relación, sí prefiero poner nombres un poco más explícitos."**
+> *"Yo prefiero trabajar con A, B y C cuando son solo hasta 3 tablas. Cuando hay más de 3 tablas en una relación, sí prefiero poner nombres un poco más explícitos."*
 
 ---
 
@@ -196,7 +196,7 @@ ORDER BY B.name;
 | **Programación** | En aplicaciones, es más fácil usar `row.country` que `row.column1` |
 | **Mantenibilidad** | Si alguien más usa tu query, entenderá los datos |
 
-> *"Es importante que ustedes coloquen correctamente los nombres de sus columnas. En Power BI o en nuestros mismos software, es más fácil apuntar a la columna 'Country' que a la columna 1 o columna 2."**
+> *"Es importante que ustedes coloquen correctamente los nombres de sus columnas. En Power BI o en nuestros mismos software, es más fácil apuntar a la columna 'Country' que a la columna 1 o columna 2."*
 
 ---
 
@@ -225,7 +225,7 @@ INNER JOIN city C ON A.Code = C.CountryCode;
 | `country` (239) × `city` (~4,000) = ~956,000 | ~956,000 | ❌ No (deberían ser ~4,000) |
 | `country` × `continent` × `city` sin condiciones | ~239 × 8 × 4,000 = ~7,600,000 | ❌ No |
 
-> *"Si ustedes hacen una importación de otra columna y se les olvida hacer la relación, no van a tener un error, pero tendrán 234 mil registros. Es muy propenso a errores."**
+> *"Si ustedes hacen una importación de otra columna y se les olvida hacer la relación, no van a tener un error, pero tendrán 234 mil registros. Es muy propenso a errores."*
 
 ---
 
@@ -251,7 +251,7 @@ INNER JOIN city C ON A.Code = C.CountryCode;
 
 > *"Es importante que ustedes coloquen correctamente los nombres de sus columnas. En Power BI es más fácil apuntar a 'Country' que a 'columna 1'."*
 
-> *"No es que no sirva o no se pueda hacer con WHERE, pero prefiero trabajar con los JOINs propiamente porque es más fácil de ver la relación."**
+> *"No es que no sirva o no se pueda hacer con WHERE, pero prefiero trabajar con los JOINs propiamente porque es más fácil de ver la relación."*
 
 ---
 
@@ -296,5 +296,3 @@ INNER JOIN city C ON A.Code = C.CountryCode;
 > ```
 >
 > **Próxima clase:** Ejemplos prácticos de `INNER JOIN` con nuestras tablas `country`, `city`, `continent` y `countrylanguage`. Veremos cómo responder preguntas del mundo real como "¿Qué idiomas se hablan en cada país?" o "¿Qué ciudades tiene Argentina?".
-
-</final_response>

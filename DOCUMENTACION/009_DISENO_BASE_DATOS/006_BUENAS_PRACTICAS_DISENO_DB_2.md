@@ -131,7 +131,7 @@ migrations/
 
 ### Principio
 
-> *"Si el esquema es muy grande, sepárenlo en pequeños diagramas un poco más digeribles.""
+> *"Si el esquema es muy grande, sepárenlo en pequeños diagramas un poco más digeribles."*
 
 | Beneficio | Explicación |
 |-----------|-------------|
@@ -348,7 +348,7 @@ ALTER TABLE products ADD COLUMN name VARCHAR(100);
 
 > *"No hay nada peor que mezclar convenciones: plural, singular, inglés, español, francés."*
 
-> *"Cambiar la estructura de la base de datos no es una tarea sencilla. Las repercusiones impactarán todas las aplicaciones conectadas."**
+> *"Cambiar la estructura de la base de datos no es una tarea sencilla. Las repercusiones impactarán todas las aplicaciones conectadas."*
 
 ---
 

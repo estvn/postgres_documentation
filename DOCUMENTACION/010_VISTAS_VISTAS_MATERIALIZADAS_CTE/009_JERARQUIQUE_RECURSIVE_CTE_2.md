@@ -333,7 +333,7 @@ SELECT * FROM get_subordinates(5);
 
 > *"Este es el objetivo de los CTE recursivos. Es el uso realmente real al cual he llegado a utilizar estos queries recursivos."*
 
-> *"Es mucho más fácil que intentar hacer UNION, UNION, UNION, o crear procedimientos almacenados."**
+> *"Es mucho más fácil que intentar hacer UNION, UNION, UNION, o crear procedimientos almacenados."*
 
 ---
 

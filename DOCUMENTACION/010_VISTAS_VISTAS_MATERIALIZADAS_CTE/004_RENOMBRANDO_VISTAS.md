@@ -235,7 +235,7 @@ ALTER MATERIALIZED VIEW nombre SET SCHEMA nuevo_esquema;
 
 > *"Entre versiones de PostgreSQL hay cosas que no se pueden hacer. Vayan a la documentación basada en su versión."*
 
-> *"Vistas y vistas materializadas son conceptos diferentes. Para renombrar una vista materializada, usen ALTER MATERIALIZED VIEW."**
+> *"Vistas y vistas materializadas son conceptos diferentes. Para renombrar una vista materializada, usen ALTER MATERIALIZED VIEW."*
 
 ---
 

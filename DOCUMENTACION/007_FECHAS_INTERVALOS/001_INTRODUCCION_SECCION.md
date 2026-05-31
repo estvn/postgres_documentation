@@ -399,7 +399,7 @@ SELECT * FROM employees WHERE hire_date >= '2024-01-01' AND hire_date < '2025-01
 
 > *"Vamos a aprender cómo hacer intervalos para que nuestro código sea dinámico."*
 
-> *"No es una sección muy larga, tiene sus tareas, y nos vemos en la próxima clase."**
+> *"No es una sección muy larga, tiene sus tareas, y nos vemos en la próxima clase."*
 
 ---
 

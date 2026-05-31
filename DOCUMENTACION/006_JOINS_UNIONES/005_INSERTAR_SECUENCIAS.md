@@ -193,7 +193,7 @@ ALTER SEQUENCE continent_code_seq CYCLE;
 | **Si necesitas reiniciar, usa `RESTART WITH`** | Explícito y controlado |
 | **Documentar reinicios** | Otros desarrolladores deben saberlo |
 
-> *"Es recomendado que una vez asignan ese número, ya no lo cambien. Estos identificadores son únicos, van a llegar a un punto donde casi no los van a modificar."**
+> *"Es recomendado que una vez asignan ese número, ya no lo cambien. Estos identificadores son únicos, van a llegar a un punto donde casi no los van a modificar."*
 
 ---
 
@@ -251,7 +251,7 @@ SELECT nextval('continent_code_seq');
 
 > *"En pgAdmin, arriba de tablas tenemos Sequences. Podemos ver la definición, valor actual, inicio, mínimo y máximo."*
 
-> *"Puedes hacer cosas interesantes con secuencias, como llaves compuestas con año y número."**
+> *"Puedes hacer cosas interesantes con secuencias, como llaves compuestas con año y número."*
 
 ---
 

@@ -360,7 +360,7 @@ FROM users;
 > - **Migraciones**: Preparar datos para transformación
 > - **Depuración**: Entender qué hay realmente en la tabla
 > 
-> **Diferencia clave que muchos初学者 no entienden:**
+> **Diferencia clave que muchos principiantes no entienden:**
 > ```sql
 > -- Esto NO modifica la tabla
 > SELECT UPPER(name) FROM users;

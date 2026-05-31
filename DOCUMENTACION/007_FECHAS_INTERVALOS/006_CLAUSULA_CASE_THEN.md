@@ -229,7 +229,7 @@ ORDER BY orden_rango;
 
 > *"El orden de las condiciones es importante. La evaluación se detiene en la primera condición verdadera."*
 
-> *"Si no ponemos ELSE y ninguna condición se cumple, el resultado será NULL."**
+> *"Si no ponemos ELSE y ninguna condición se cumple, el resultado será NULL."*
 
 ---
 

@@ -282,7 +282,7 @@ END IF;
 
 > *"PL/pgSQL es bien flexible. Hay muchas sintaxis. Memoriza una, y luego adáptala al estándar de tu empresa."*
 
-> *"Si algo así sucede, no quiero que se ejecute mi función. Lancemos una excepción."**
+> *"Si algo así sucede, no quiero que se ejecute mi función. Lancemos una excepción."*
 
 ---
 

@@ -222,7 +222,7 @@ CREATE TABLE order_statuses (
 
 > *"No traten de asimilar todo en completo porque les va a levantar la cabeza, se van a estresar."*
 
-> *"Parte de cualquier documentación técnica que hagas, si se puede exportar a PDF, imágenes, o generar scripts de creación, es super útil."**
+> *"Parte de cualquier documentación técnica que hagas, si se puede exportar a PDF, imágenes, o generar scripts de creación, es super útil."*
 
 ---
 
